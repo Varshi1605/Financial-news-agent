@@ -1,0 +1,30 @@
+# Financial Data APIs
+requests>=2.31.0
+
+
+# Data Processing
+pandas>=2.0.0
+numpy>=1.24.0
+
+
+# Web Scraping
+beautifulsoup4>=4.12.0
+lxml>=5.0.0
+feedparser>=6.0.0
+
+
+# Sentiment Analysis
+textblob>=0.17.1
+vaderSentiment>=3.3.2
+
+
+# Utilities
+python-dotenv>=1.0.0
+asyncio>=3.4.3
+aiofiles>=23.2.1
+pytz>=2024.1
+
+
+# Optional: For advanced NLP
+# transformers>=4.30.0
+# torch>=2.0.0
